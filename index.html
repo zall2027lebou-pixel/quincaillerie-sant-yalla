@@ -1,4 +1,5 @@
-<!DOCTYPE html><html lang="fr"><head>
+<!DOCTYPE html><html lang="fr">
+  <head>
   <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0d3b8e">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -527,13 +528,11 @@ setInterval(syTick,6000);setTimeout(syTick,500);
 
 let pm='Espèces';
 draw();
-</script></body>
-<script>
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('sw.js');
-}
-
-addEventListener('beforeprint',()=>{const z=document.querySelector('#ov .dz:not(.hz)');if(!z)return;Object.assign(z.style,{zoom:1,width:'718px',minHeight:'0',padding:'0'});z.style.setProperty('--fit',1);z.style.setProperty('--fh','230px');const f=Math.min(1,980/z.scrollHeight);z.style.setProperty('--fit',f);z.style.zoom=f;z.style.width='';z.style.minHeight=(1000/f)+'px'});
-addEventListener('afterprint',()=>{const z=document.querySelector('#ov .dz:not(.hz)');if(!z)return;z.style.width=z.style.minHeight=z.style.padding='';fitDoc()});
 </script>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
+</script>
+</body>
 </html>
