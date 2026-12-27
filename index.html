@@ -576,7 +576,7 @@ db.users.forEach(u=>{if(u.role=='Caissier'&&!db.params.venteV){u.droits=u.droits
 
 let pm='Espèces';
 draw();
-</script></body>
+</script>
 <script>
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js');
@@ -585,4 +585,5 @@ if ('serviceWorker' in navigator) {
 addEventListener('beforeprint',()=>{const z=document.querySelector('#ov .dz:not(.hz)');if(!z)return;Object.assign(z.style,{zoom:1,width:'718px',minHeight:'0',padding:'0'});z.style.setProperty('--fit',1);z.style.setProperty('--fh','230px');const f=Math.min(1,980/z.scrollHeight);z.style.setProperty('--fit',f);z.style.zoom=f;z.style.width='';z.style.minHeight=(1000/f)+'px'});
 addEventListener('afterprint',()=>{const z=document.querySelector('#ov .dz:not(.hz)');if(!z)return;z.style.width=z.style.minHeight=z.style.padding='';fitDoc()});
 </script>
+  </body>
 </html>
